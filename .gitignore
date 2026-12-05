@@ -1,0 +1,12 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+
+# PyCharm settings (must never be uploaded)
+.idea/
+
+# Dataset and extracted features (too big for GitHub)
+data/
